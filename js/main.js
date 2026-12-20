@@ -412,22 +412,8 @@
 
 
   /* ---------- 공유하기 ---------- */
-  // 1) OS 공유창(navigator.share) → 2) 모바일: 카카오톡 대화방 선택(Kakao.Share) → 3) 주소 복사
-  // 안드로이드 카톡 인앱 브라우저(웹뷰)에는 navigator.share 가 없어서 2) 로 넘어갑니다.
-  if (isMobile && C.kakaoJsKey) {   // 클릭 후에 로드하면 늦으므로 미리 로드
-    var ks = doc.createElement("script");
-    ks.src = "https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js";
-    ks.integrity = "sha384-v6JKY3z4FUkWq21oZDHZe74YvuPk/WUrVLrDHTBojHXClOSa3iXy7sCXPY1jkFbj";
-    ks.crossOrigin = "anonymous";
-    ks.onload = function () { try { if (!Kakao.isInitialized()) Kakao.init(C.kakaoJsKey); } catch (e) {} };
-    doc.head.appendChild(ks);
-  }
-  function shareFallback() {
-    try {
-      if (isMobile && window.Kakao && Kakao.isInitialized()) { Kakao.Share.sendScrap({ requestUrl: C.shareUrl }); return; }
-    } catch (e) {}
-    copyText(C.shareUrl, "주소가 복사되었습니다");
-  }
+  // OS 공유창(navigator.share)이 없거나 실패하면 주소 복사 (안드로이드 카톡 인앱 브라우저는 공유창이 없어 복사로 감)
+  function shareFallback() { copyText(C.shareUrl, "주소가 복사되었습니다"); }
   $("#share-btn").addEventListener("click", function () {
     var data = { title: C.shareTitle, text: C.shareText, url: C.shareUrl };
     if (navigator.share) {
