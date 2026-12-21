@@ -61,6 +61,7 @@ p,li{text-wrap:balance}   /* 좁은 화면에서 마지막 단어 하나만 다�
 .invite__parents{margin-top:2.4em}
 .invite__parents p{margin-bottom:.3em}
 .invite__parents .rel{margin:0 .5em;color:var(--sub);font-size:var(--fs-sm)}
+.invite__parents .rel__who{display:inline-block;width:2em;text-align:center}   /* 아들(2자)·딸(1자) 폭을 맞춰 두 줄 길이를 같게 */
 .invite__parents strong{font-weight:700;letter-spacing:.1em}
 
 /* schedule */
