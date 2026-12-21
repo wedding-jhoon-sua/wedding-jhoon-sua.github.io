@@ -31,12 +31,12 @@ window.WEDDING_CONFIG = {
     { side: "신랑측", rows: [
       { rel: "신랑", name: "김정훈", bank: "토스뱅크", number: "1000-6122-9456" },
       { rel: "아버지", name: "김도형", bank: "농협은행", number: "461-02-393163" },
-      // { rel: "어머니", name: "강혜영", bank: "xx은행", number: "xxxx" }
+      { rel: "어머니", name: "강혜영", bank: "토스뱅크", number: "1000-1789-9995" }
     ]},
     { side: "신부측", rows: [
       { rel: "신부", name: "김수아", bank: "카카오뱅크", number: "3333-07-0185524" },
-      // { rel: "아버지", name: "김동회", bank: "xx은행", number: "xxxx" },
-      // { rel: "어머니", name: "정선영", bank: "xx은행", number: "xxxx" }
+      { rel: "아버지", name: "김동회", bank: "국민은행", number: "612525-01-002852" },
+      { rel: "어머니", name: "정선영", bank: "신한은행", number: "110-301-670891" }
     ]}
   ]
 };
