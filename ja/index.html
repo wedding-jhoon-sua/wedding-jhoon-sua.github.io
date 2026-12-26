@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- 상대경로(css/, js/, assets/, photos.js 안의 사진 경로)를 모두 사이트 루트 기준으로: 한국어판 파일을 그대로 공유 -->
+  <base href="../">
+  <meta name="theme-color" content="#faf8f3">
+  <title>jhoon.kim · suakim 結婚式のご案内</title>
+  <meta name="description" content="2027年3月28日（日）午前11時　京畿教総ウェディングハウス（韓国・水原）">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="jhoon.kim · suakim 結婚式のご案内">
+  <meta property="og:description" content="2027年3月28日（日）午前11時　京畿教総ウェディングハウス（韓国・水原）">
+  <meta property="og:image" content="https://wedding-jhoon-sua.github.io/assets/photos/og.jpg">
+  <meta property="og:image:width" content="941">
+  <meta property="og:image:height" content="493">
+  <meta property="og:url" content="https://wedding-jhoon-sua.github.io/ja/">
+  <meta property="og:site_name" content="jhoon.kim · suakim 結婚式のご案内">
+  <meta property="og:locale" content="ja_JP">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Gowun+Batang:wght@400;700&family=Kiwi+Maru:wght@400;500&family=Zen+Old+Mincho:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💍</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* 일본어판만: Gaegu·Gowun Batang 에는 가나가 없어서 분위기가 비슷한 일본어 폰트를 앞에 둠 (한글 이름은 뒤의 한국어 폰트로 표시) */
+    :root{--hand:"Kiwi Maru","Gaegu","Gowun Batang",serif;--serif:"Zen Old Mincho","Gowun Batang","Noto Serif JP",serif}
+    /* keep-all 은 띄어쓰기가 없는 일본어를 줄바꿈하지 못함 → 문절 단위 줄바꿈(지원 안 되면 일반 줄바꿈) */
+    body{word-break:normal;word-break:auto-phrase;line-break:strict}
+    /* 한국어판과 같은 '두 줄 고정': 가장 긴 줄(Kiwi Maru 23em, 가나·한자 1자 = 1em)이 본문 폭에 맞도록 */
+    .bugnote{font-size:min(var(--fs-note),calc((min(100vw,480px) - 48px) / 23.4))}
+    .addr .l + .l{font-size:var(--fs-sm);color:var(--sub)}
+    /* 장소명(13자)이 좁은 화면에서 단어 중간에 끊기지 않게 */
+    .venue{font-size:min(var(--fs-h3),calc((min(100vw,480px) - 48px) / 13.2))}
+    /* 계좌번호: Zen Old Mincho 숫자는 폭이 넓어 320px 에서 줄바꿈됨 → 한국어판과 같은 글꼴 */
+    .acc__num{font-family:"Gowun Batang",var(--serif)}
+    /* 부모님 두 줄 길이 맞춤: 영문 이름 폭이 달라(jhoon.kim 5.43em / suakim 3.9em) 이름 칸을 긴 쪽 폭으로 고정 */
+    .invite__parents strong{display:inline-block;width:5.5em;text-align:left}
+    /* 영문 이름·서명은 한국어판 이름처럼 Gaegu 손글씨 (Gaegu 에 없는 「より」는 Kiwi Maru) */
+    .hero__names,.share__sign{font-family:"Gaegu",var(--hand)}
+    /* 첫 화면 이름은 한 줄 고정: 「jhoon.kim & suakim」(Gaegu 10.64em)이 본문 폭에 맞도록 작아짐. & 도 같은 비율로 */
+    .hero__names{white-space:nowrap;font-size:min(var(--fs-h1),calc((min(100vw,480px) - 48px) / 10.9))}
+    .hero__names .amp{font-size:.667em}
+    /* 달력 숫자·D-day 는 한국어판처럼 Gaegu 손글씨 숫자 (Gaegu 에 없는 요일 한자는 Kiwi Maru) */
+    .cal__grid,.dday__value{font-family:"Gaegu",var(--hand)}
+  </style>
+</head>
+<body>
+<main class="page">
+
+  <!-- 시작 -->
+  <section class="hero" id="hero">
+    <div class="hero__photo reveal">
+      <img src="assets/photos/main.jpg" alt="jhoon.kim · suakim" onerror="this.parentNode.classList.add('is-empty'); this.remove()">
+    </div>
+    <h1 class="hero__names reveal">jhoon.kim <span class="amp">&amp;</span> suakim</h1>
+    <p class="hero__info reveal"><span class="l">2027年3月28日（日）午前11時</span><span class="l">京畿教総ウェディングハウス</span></p>
+  </section>
+
+  <!-- 모시는 말씀 -->
+  <section class="section" id="invite">
+    <h2 class="section__title reveal">ご挨拶</h2>
+    <div class="invite reveal">
+      <p class="invite__lead">ふたり、結婚します</p>
+      <p><span class="l">まだまだ子どもだった私たちふたりが</span><span class="l">これからは、互いを一生守っていきます。</span></p>
+      <p><span class="l">まだ花も咲きそろわない早春、</span><span class="l">これからふたりで重ねていく四季の、</span><span class="l">その始まりを、ご一緒にお祝いください。</span></p>
+      <div class="invite__parents">
+        <p>김도형 · 강혜영<span class="rel">の<span class="rel__who">長男</span></span><strong>jhoon.kim</strong></p>
+        <p>김동회 · 정선영<span class="rel">の<span class="rel__who">長女</span></span><strong>suakim</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 예식 일정 -->
+  <section class="section" id="schedule">
+    <h2 class="section__title reveal">結婚式の日</h2>
+    <div class="reveal center">
+      <p class="date-main">2027年3月28日</p>
+      <p class="date-sub">日曜日 午前11時</p>
+    </div>
+    <div class="calendar reveal" id="calendar" aria-label="2027年3月のカレンダー"></div>
+    <div class="dday reveal">
+      <p class="dday__label">結婚式まで</p>
+      <p class="dday__value" id="dday">D-0</p>
+      <p class="dday__text" id="dday-text"></p>
+    </div>
+    <div class="reveal center">
+      <a class="btn" href="ja/wedding.ics" id="add-cal">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg>
+        カレンダーに追加
+      </a>
+    </div>
+  </section>
+
+  <!-- 오시는 길 -->
+  <section class="section" id="location">
+    <h2 class="section__title reveal">アクセス</h2>
+    <div class="reveal center">
+      <p class="venue">京畿教総ウェディングハウス <span class="venue__hall">（貸切ホール）</span></p>
+      <p class="addr" id="addr"><span class="l">韓国 京畿道 水原市 八達区 八達山路 89-13</span><span class="l" lang="ko">경기도 수원시 팔달구 팔달산로 89-13</span></p>
+      <button class="btn btn--small" type="button" data-copy="경기도 수원시 팔달구 팔달산로 89-13" data-copy-msg="住所（韓国語）をコピーしました">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg>
+        住所をコピー（韓国語）
+      </button>
+    </div>
+
+    <div class="map reveal" id="map">
+      <div class="map__fallback" id="map-fallback">
+        <p>地図を読み込んでいます…</p>
+      </div>
+    </div>
+
+    <div class="mapbtns reveal">
+      <button class="btn mapbtn" type="button" data-map="naver"><img src="assets/icons/naver-map.png" alt="" class="mapbtn__icon" onerror="this.style.display='none'">NAVER地図</button>
+      <button class="btn mapbtn" type="button" data-map="kakao"><img src="assets/icons/kakao-map.png" alt="" class="mapbtn__icon" onerror="this.style.display='none'">カカオマップ</button>
+      <button class="btn mapbtn" type="button" data-map="tmap"><img src="assets/icons/t-map.png" alt="" class="mapbtn__icon" onerror="this.style.display='none'">TMAP</button>
+    </div>
+
+    <div class="notice reveal">
+      <h3>駐車場のご案内</h3>
+      <ul>
+        <li>会場または旧京畿道庁の駐車場をご利用いただけます</li>
+        <li>駐車時間の制限はありません</li>
+      </ul>
+      <h3>シャトルバスのご案内</h3>
+      <ul>
+        <li>乗り場：水原駅地下街13番出口から50m直進</li>
+        <li>シャトルバスは随時運行しています</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 마음 전하실 곳 -->
+  <section class="section" id="account">
+    <h2 class="section__title reveal">お祝いのお振込先</h2>
+    <p class="section__desc reveal"><span class="l">ご出席が叶わない方のために、</span><span class="l">口座番号をご案内いたします。</span><span class="l">タップするとコピーできます。</span></p>
+    <div class="accounts reveal" id="accounts"></div>
+  </section>
+
+  <!-- 방명록 -->
+  <section class="section" id="guestbook">
+    <h2 class="section__title reveal">お祝いのひとこと</h2>
+    <form class="gb__form reveal" id="gb-form" autocomplete="off">
+      <input class="gb__input" name="name" maxlength="20" placeholder="お名前" required>
+      <textarea class="gb__input" name="message" maxlength="300" rows="4" placeholder="お祝いのメッセージをお書きください" required></textarea>
+      <input type="text" name="website" class="gb__hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="gb__row">
+        <span class="gb__count" id="gb-count">0/300</span>
+        <button class="btn btn--primary" type="submit">送信する</button>
+      </div>
+      <p class="upload__status" id="gb-status" role="status"></p>
+    </form>
+    <div class="gb__list reveal" id="gb-list"></div>
+    <nav class="gb__pager" id="gb-pager" aria-label="メッセージのページ" hidden>
+      <button class="gb__pbtn" type="button" id="gb-prev" aria-label="前のページ"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <span class="gb__page" id="gb-page">1 / 1</span>
+      <button class="gb__pbtn" type="button" id="gb-next" aria-label="次のページ"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </nav>
+  </section>
+
+  <!-- 사진첩 -->
+  <section class="section" id="gallery">
+    <h2 class="section__title reveal">ふたりのひととき</h2>
+    <div class="gallery reveal" id="gallery-grid"></div>
+
+    <div class="upload reveal">
+      <h3 class="upload__title">アルバムを彩ってください</h3>
+      <p class="upload__desc"><span class="l">大切な瞬間を収めた写真をお送りください。</span><span class="l">写真は、私たちふたりだけが拝見します。</span></p>
+      <label class="btn upload__btn" id="upload-label">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 20h16"/></svg>
+        写真を送る
+        <input type="file" id="upload-input" accept="image/*" multiple hidden>
+      </label>
+      <p class="upload__status" id="upload-status" role="status"></p>
+    </div>
+  </section>
+
+  <!-- 공유하기 -->
+  <section class="section share" id="share">
+    <div class="reveal center">
+      <p class="share__thanks"><span class="l">大切なお時間を割いて祝福してくださり、</span><span class="l">心より感謝いたします。</span></p>
+      <p class="share__sign">jhoon · suaより</p>
+      <button class="btn btn--primary" type="button" id="share-btn">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4"/></svg>
+        招待状をシェアする
+      </button>
+    </div>
+    <p class="bugnote reveal"><span class="l">手作りなので、至らない点があるかもしれません。</span><span class="l">不具合があれば、こっそり教えてください 🐛</span></p>
+  </section>
+
+</main>
+
+<!-- 사진 확대 모달 -->
+<div class="modal" id="modal" hidden aria-modal="true" role="dialog" aria-label="写真の拡大">
+  <button class="modal__btn modal__close" type="button" id="modal-close" aria-label="閉じる"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="modal__btn modal__prev" type="button" id="modal-prev" aria-label="前の写真"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <img class="modal__img" id="modal-img" alt="">
+  <button class="modal__btn modal__next" type="button" id="modal-next" aria-label="次の写真"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/config.js"></script>
+<script src="ja/ja.js"></script>
+<script src="js/photos.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
