@@ -182,7 +182,7 @@
     var copyIco = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg>';
     var h = "";
     C.accounts.forEach(function (g, gi) {
-      h += '<div class="acc is-open" id="acc' + gi + '"><button class="acc__head" type="button" aria-expanded="true"><span>' + g.side + "</span>" + chev + '</button><div class="acc__body">';
+      h += '<div class="acc" id="acc' + gi + '"><button class="acc__head" type="button" aria-expanded="false"><span>' + g.side + "</span>" + chev + '</button><div class="acc__body">';
       g.rows.forEach(function (r) {
         var full = r.bank + " " + r.number;
         h += '<button class="acc__row" type="button" data-copy="' + full + '" data-copy-msg="' + r.rel + ' ' + r.name + ' 계좌번호가 복사되었습니다">' +
