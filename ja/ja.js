@@ -6,7 +6,7 @@
   "use strict";
   var C = window.WEDDING_CONFIG;
   C.shareUrl = "https://wedding-jhoon-sua.github.io/ja/";
-  C.shareTitle = "jhoon.kim · suakim 結婚式のご案内";
+  C.shareTitle = "jhoon.kim · suakim ふたり、結婚します";
   C.shareText = "大切なお時間を割いて祝福してくださり、心より感謝いたします。\njhoon · suaより";
 
   var SIDE = { "신랑측": "新郎側", "신부측": "新婦側" };
